@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.custom-file-upload {
+    border: 2px dashed #ccc;
+    display: inline-block;
+    padding: 12px 24px;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #fafafa;
+    transition: all 0.3s;
+    font-weight: bold;
+    color: #555;
+}
+
+.custom-file-upload:hover {
+    background-color: #e9ecef;
+    border-color: #007bff;
+    color: #007bff;
+}
+
+.image-container img {
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: 10px;
+    margin-top: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.prediction-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.cat { color: #e67e22; }
+.dog { color: #2980b9; }
+
+.error {
+    color: red;
+    margin-top: 1rem;
+}
